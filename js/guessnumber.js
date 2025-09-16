@@ -43,6 +43,8 @@ function testNumber() {
     guess = inpGuess.value;
     guessCount++;
     console.log("guess: " + guess);
+    lblScore.textContent = 20 - guessCount;
+
     if (guess == secretNumber) {
         youWin()
     }
@@ -53,7 +55,7 @@ function testNumber() {
      //han gætter for højt
         lblMessage.textContent = "Du har gættet for højt";
     }
-    
+
 }
 
 pbAgain.addEventListener("click", startNewGame);
